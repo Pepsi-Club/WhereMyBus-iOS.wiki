@@ -16,3 +16,4 @@
 - 각자 NewPage로 작성후 [ 이름 ] ( 링크 작성 ) 형태 Home 수정
 
 ## 회고
+- [~ v1.0.2](https://github.com/Pepsi-Club/WhereByBus/wiki/v1.0.2-(2024.03.22)
