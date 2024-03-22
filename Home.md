@@ -9,6 +9,7 @@
 
 ## 🤝그라운드 룰
 // 깃(커밋, 브랜치)
+- [Git 규칙](https://github.com/Pepsi-Club/WhereByBus/wiki/Git)
 // 코딩 컨벤션
 // 팀룰
 
