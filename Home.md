@@ -19,6 +19,7 @@
 - [Git 규칙](https://github.com/Pepsi-Club/WhereByBus/wiki/Git)
 - [코드 컨벤션](https://github.com/Pepsi-Club/WhereByBus/wiki/CodeConvention)
 - [아키텍쳐, 디자인패턴](https://github.com/Pepsi-Club/WhereByBus/wiki/Architecture&DesignPattern)
+- [앱 버전 관리](https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/App-version-%EA%B4%80%EB%A6%AC)
 
 ## 👩🏻‍💻🧑🏻‍💻 기술적 도전
 - 각자 NewPage로 작성후 [ 이름 ] ( 링크 작성 ) 형태 Home 수정
