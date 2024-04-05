@@ -1,4 +1,5 @@
 ### 브랜치 전략
+
 - 깃 전략
     - main
         - 실제 배포되는 브랜치
@@ -9,6 +10,7 @@
     - 브랜치 네이밍
         - release
         - feat/#이슈넘버
+
 
 ### 커밋 메세지
 
@@ -27,13 +29,13 @@
 
 ### 이슈 Template
 
-다음과 같이 작업 내용을 입력하고, Todo를 정리합니다.
+다음과 같이 **1.작업 내용**을 입력하고, **2.Todo**를 정리합니다.
 ![image](https://github.com/Pepsi-Club/WhereMyBus-iOS/assets/65907001/4aafc209-6b71-4099-b88b-7cc38a88ae1a)
 
 
 ### PR Template
 
-다음과 같이 작업내용(사진첨부)과 해당 PR을 리뷰할 리뷰어를 태그합니다.
+다음과 같이** 1.작업내용**과 해당 PR을 리뷰할 **2.리뷰어**를 태그합니다.
 ![image](https://github.com/Pepsi-Club/WhereMyBus-iOS/assets/65907001/e4e8036b-81d4-453c-b776-994eb3c0e69c)
 
 
