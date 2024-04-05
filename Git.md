@@ -27,8 +27,17 @@
 
 ### 이슈 Template
 
+다음과 같이 작업 내용을 입력하고, Todo를 정리합니다.
+![image](https://github.com/Pepsi-Club/WhereMyBus-iOS/assets/65907001/4aafc209-6b71-4099-b88b-7cc38a88ae1a)
+
 
 ### PR Template
-// 머지
+
+다음과 같이 작업내용(사진첨부)과 해당 PR을 리뷰할 리뷰어를 태그합니다.
+![image](https://github.com/Pepsi-Club/WhereMyBus-iOS/assets/65907001/e4e8036b-81d4-453c-b776-994eb3c0e69c)
+
 
 ### 페어프로그래밍 규칙
+
+매주 돌아가며 2명씩 팀을 짓습니다. 페어가 된 둘은 각각 서로의 코드를 리뷰하며 더 좋은 품질의 코드를 짤 수 있도록 리뷰하고 공유합니다.
+또한 PR시, 페어의 리뷰를 받지 못하면 머지가 진행 될 수 없습니다. 
