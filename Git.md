@@ -45,7 +45,7 @@ Setting | UI, 기능 외의 설정 파일 추가 / 수정
 # * Build - 업데이트, 버전 올라갈 때
 # * Setting - UI, 기능 외의 설정 파일 추가 / 수정
 </code></pre>
-<!-- notionvc: a93bb309-59b4-43ff-bf1b-8b7418b5759f --><!--EndFragment-->
+<!-- notionvc: 34ecbf44-0f5d-4357-8e40-70b3f9e220e1 --><!--EndFragment-->
 </body>
 </html>
 ### 이슈 Template
