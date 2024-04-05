@@ -10,7 +10,7 @@
 </div>
 
 ## 기획 및 디자인
-[기획/디자인] https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/%EA%B8%B0%ED%9A%8D-%EB%94%94%EC%9E%90%EC%9D%B8
+[기획/디자인](https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/%EA%B8%B0%ED%9A%8D-%EB%94%94%EC%9E%90%EC%9D%B8)
 
 ## 🤝그라운드 룰
 - [팀룰](https://github.com/Pepsi-Club/WhereByBus/wiki/Pepsi%E2%80%90Club-Rule)
