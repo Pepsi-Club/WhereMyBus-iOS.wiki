@@ -24,3 +24,4 @@
 
 ## 회고
 - [Release v1.0.2를 마친 펩시개발자들의 회고](https://github.com/Pepsi-Club/WhereByBus/wiki/v1.0.2-(2024.03.22))
+- [Release v1.2.1를 마친 펩시개발자들의 회고](https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/v1.2.1-(2024.04.19))
