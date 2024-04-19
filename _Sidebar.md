@@ -14,3 +14,7 @@
 ---------------------------------------
 
 ### 회고
+
+[v 1.0.2 회고](https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/v1.0.2-(2024.03.22))
+
+[v 1.2.1 회고](https://github.com/Pepsi-Club/WhereMyBus-iOS/wiki/v1.2.1-(2024.04.19))
